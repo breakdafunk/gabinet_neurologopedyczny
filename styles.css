@@ -407,6 +407,18 @@ footer {
   font-size: 1rem;
   margin-bottom: 1rem;
 }
+.service-page .service-article h2 {
+  font-family: "Lora", serif;
+  font-size: 1.25rem;
+  margin: 1.6rem 0 0.6rem;
+}
+.service-page .service-article ul {
+  margin: 0 0 1rem 1.3rem;
+}
+footer a {
+  color: inherit;
+  text-decoration: underline;
+}
 .service-page .back-link {
   display: inline-block;
   margin-top: 1.5rem;

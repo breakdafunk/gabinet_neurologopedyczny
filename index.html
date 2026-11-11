@@ -13,8 +13,24 @@
     </title>
     <link rel="canonical" href="https://neurologopedabogdziewicz.pl/">
     <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:site_name" content="Gabinet Neurologopedyczny mgr Monika Bogdziewicz" />
+    <meta property="og:title" content="Neurologopeda Piastów, Pruszków, Ożarów Mazowiecki – mgr Monika Bogdziewicz" />
+    <meta property="og:description" content="Diagnoza i terapia neurologopedyczna dzieci, konsultacje niemowląt, terapia miofunkcjonalna i elektrostymulacja w Piastowie." />
+    <meta property="og:url" content="https://neurologopedabogdziewicz.pl/" />
+    <meta property="og:image" content="https://neurologopedabogdziewicz.pl/img/main-1200.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
-    <link rel="preload" as="image" href="img/main.avif" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      href="img/main-1200.avif"
+      imagesrcset="img/main-750.avif 750w, img/main-1200.avif 1200w"
+      imagesizes="(max-width: 640px) 375px, 600px"
+      fetchpriority="high"
+    />
     <link
       rel="icon"
       type="image/png"
@@ -34,60 +50,72 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
+        "@type": ["LocalBusiness", "MedicalBusiness"],
         "name": "Gabinet Neurologopedyczny mgr Monika Bogdziewicz",
         "url": "https://neurologopedabogdziewicz.pl/",
+        "image": "https://neurologopedabogdziewicz.pl/img/logo.png",
         "telephone": "+48509275248",
+        "email": "neurologopeda.bogdziewicz@gmail.com",
+        "priceRange": "170-500 PLN",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 52.1866676,
+          "longitude": 20.834543
+        },
+        "hasMap": "https://www.google.com/maps/place/Gabinet+Neurologopedyczny+mgr+Monika+Bogdziewicz/@52.1866676,20.834543,17z",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
         "areaServed": [
-              { "@type": "City", "name": "Piastów" },
-              { "@type": "City", "name": "Pruszków" },
-              { "@type": "City", "name": "Ożarów Mazowiecki" }
-            ],
+          { "@type": "City", "name": "Piastów" },
+          { "@type": "City", "name": "Pruszków" },
+          { "@type": "City", "name": "Ożarów Mazowiecki" }
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "ul. Skorupki 16a",
           "addressLocality": "Piastów",
           "postalCode": "05-820",
-          "addressCountry": "PL",
-          "image": "https://neurologopedabogdziewicz.pl/img/logo.png",
-          "openingHours": "Fr 09:00-16:00",
-          "priceRange": "170-500 PLN",
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Cennik usług",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": { "@type": "Service", "name": "Konsultacja neurologopedyczna" },
-                "price": "250",
-                "priceCurrency": "PLN"
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": { "@type": "Service", "name": "Terapia indywidualna" },
-                "price": "170",
-                "priceCurrency": "PLN"
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": { "@type": "Service", "name": "Terapia miofunkcjonalna" },
-                "price": "170",
-                "priceCurrency": "PLN"
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": { "@type": "Service", "name": "Terapia miofunkcjonalna z Elektrostymulacją" },
-                "price": "190",
-                "priceCurrency": "PLN"
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": { "@type": "Service", "name": "Elektrostymulacja - pakiet 10 zabiegów" },
-                "price": "500",
-                "priceCurrency": "PLN"
-              }
-            ]
-          }
+          "addressCountry": "PL"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Cennik usług",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Konsultacja neurologopedyczna" },
+              "price": "250",
+              "priceCurrency": "PLN"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Terapia indywidualna" },
+              "price": "170",
+              "priceCurrency": "PLN"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Terapia miofunkcjonalna" },
+              "price": "170",
+              "priceCurrency": "PLN"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Terapia miofunkcjonalna z Elektrostymulacją" },
+              "price": "190",
+              "priceCurrency": "PLN"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Elektrostymulacja - pakiet 10 zabiegów" },
+              "price": "500",
+              "priceCurrency": "PLN"
+            }
+          ]
         }
       }
     </script>
@@ -116,16 +144,24 @@
       <section class="hero">
         <div class="hero-inner">
         <picture>
-          <source srcset="img/main.avif" type="image/avif" />
+          <source
+            type="image/avif"
+            srcset="img/main-750.avif 750w, img/main-1200.avif 1200w"
+            sizes="(max-width: 640px) 375px, 600px"
+          />
           <img
-            src="img/main.jpg"
+            src="img/main-1200.jpg"
+            srcset="img/main-750.jpg 750w, img/main-1200.jpg 1200w"
+            sizes="(max-width: 640px) 375px, 600px"
             alt="mgr Monika Bogdziewicz – neurologopeda, elektrostymulacja"
             class="hero-avatar"
             width="600"
             height="600"
             fetchpriority="high"
             loading="eager"
+            decoding="async"
           />
+        </picture>
           <h1>mgr Monika Bogdziewicz</h1>
           <p class="subtitle">
             Neurologopeda · Terapeuta Integracji Sensorycznej · Trener TUS
@@ -146,7 +182,7 @@
           <h2 class="section-title">Usługi</h2>
           <div class="section-line"></div>
           <div class="services-grid">
-            <a class="service-card" href="uslugi/konsultacje-niemowlat.html">
+            <a class="service-card" href="/uslugi/konsultacje-niemowlat.html">
               <div class="service-icon">👶</div>
               <h3>Konsultacje niemowląt i dzieci</h3>
               <p>
@@ -157,7 +193,7 @@
               <span class="service-more">Dowiedz się więcej →</span>
             </a>
 
-            <a class="service-card" href="uslugi/terapia-neurologopedyczna.html">
+            <a class="service-card" href="/uslugi/terapia-neurologopedyczna.html">
               <div class="service-icon">🧠</div>
               <h3>Terapia neurologopedyczna</h3>
               <p>
@@ -167,7 +203,7 @@
               <span class="service-more">Dowiedz się więcej →</span>
             </a>
 
-            <a class="service-card" href="uslugi/terapia-miofunkcjonalna.html">
+            <a class="service-card" href="/uslugi/terapia-miofunkcjonalna.html">
               <div class="service-icon">👄</div>
               <h3>Terapia miofunkcjonalna</h3>
               <p>
@@ -178,7 +214,7 @@
               <span class="service-more">Dowiedz się więcej →</span>
             </a>
 
-            <a class="service-card" href="uslugi/elektrostymulacja.html">
+            <a class="service-card" href="/uslugi/elektrostymulacja.html">
               <div class="service-icon">⚡</div>
               <h3>Elektrostymulacja logopedyczna</h3>
               <p>
@@ -199,12 +235,21 @@
           <div class="section-line"></div>
           <div class="about-grid">
             <picture>
-              <source srcset="img/o-mnie.avif" type="image/avif" />
+              <source
+                type="image/avif"
+                srcset="img/o-mnie-560.avif 560w, img/o-mnie-800.avif 800w"
+                sizes="(max-width: 640px) 280px, 400px"
+              />
               <img
-                src="img/o-mnie.jpg"
-                alt="mgr Monika Bogdziewicz – neurologopeda, elektrostymulacja"
+                src="img/o-mnie-800.jpg"
+                srcset="img/o-mnie-560.jpg 560w, img/o-mnie-800.jpg 800w"
+                sizes="(max-width: 640px) 280px, 400px"
+                alt="Neurologopeda Monika Bogdziewicz siedząca w gabinecie"
                 class="about-photo"
+                width="400"
+                height="530"
                 loading="lazy"
+                decoding="async"
               />
             </picture>
             <div class="about-text">
@@ -310,7 +355,7 @@
     </main>
     <footer>
       © 2026 Monika Bogdziewicz – Gabinet Neurologopedyczny · Wszelkie prawa
-      zastrzeżone
+      zastrzeżone · <a href="/polityka-prywatnosci.html">Polityka prywatności</a>
     </footer>
     <!-- Rezerwacja -->
     <a
