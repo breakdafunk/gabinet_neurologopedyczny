@@ -88,8 +88,8 @@ nav {
   gap: 0.6rem;
 }
 .nav-logo img {
-  height: 155px;
-  width: 155px;
+  height: 90px;
+  width: 90px;
   display: block;
 }
 .nav-links {
@@ -377,7 +377,7 @@ footer {
   padding: 3rem 2rem 4rem;
 }
 .service-page .service-article {
-  max-width: 760px;
+  max-width: 840px;
   margin: 0 auto;
   background: #fff;
   border-radius: 20px;
@@ -387,7 +387,7 @@ footer {
 .service-page .service-image {
   display: block;
   width: 100%;
-  max-width: 520px;
+  max-width: 680px;
   height: auto;
   margin: 0 auto 2rem;
   border-radius: 20px;
@@ -397,7 +397,7 @@ footer {
   font-family: "Lora", serif;
   font-size: 2rem;
   color: var(--text);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.7rem;
   line-height: 1.25;
 }
 .service-page .section-line {
@@ -410,10 +410,66 @@ footer {
 .service-page .service-article h2 {
   font-family: "Lora", serif;
   font-size: 1.25rem;
-  margin: 1.6rem 0 0.6rem;
+  margin: 2rem 0 0.8rem;
+}
+.service-page .service-article h3 {
+  font-size: 1.05rem;
+  margin: 1.1rem 0 0.3rem;
 }
 .service-page .service-article ul {
   margin: 0 0 1rem 1.3rem;
+}
+.service-page .indications {
+  background: var(--cream);
+  border: 1px solid var(--rose);
+  border-radius: 16px;
+  padding: 1.2rem 1.4rem 0.8rem;
+  margin: 0.8rem 0 1.6rem;
+}
+.service-page .indications h2 {
+  margin-top: 0;
+}
+.service-page .indications ul {
+  margin-bottom: 0.4rem;
+}
+.service-page .price-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.2rem;
+  background: var(--peach);
+  border: 1px solid var(--rose);
+  border-radius: 16px;
+  padding: 1.2rem 1.4rem;
+  margin: 0.8rem 0 1.6rem;
+}
+.service-page .price-card h2 {
+  margin: 0 0 0.25rem;
+}
+.service-page .price-card p {
+  margin: 0;
+  font-weight: 600;
+}
+.service-page .price-card .btn {
+  white-space: nowrap;
+  padding: 0.65rem 1.25rem;
+}
+.service-page .faq-item {
+  border-bottom: 1px solid var(--rose);
+}
+.service-page .faq-item summary {
+  cursor: pointer;
+  padding: 0.85rem 0.2rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.service-page .faq-item summary::marker {
+  color: var(--accent-text);
+}
+.service-page .faq-item p {
+  margin: 0;
+  padding: 0 0.2rem 0.9rem 1.15rem;
+  color: var(--muted);
 }
 footer a {
   color: inherit;
@@ -449,8 +505,8 @@ footer a {
     padding: 0.5rem 1.2rem;
   }
   .nav-logo img {
-    width: 135px;
-    height: 135px;
+    width: 78px;
+    height: 78px;
   }
   .about-photo {
     width: 280px;
@@ -468,5 +524,11 @@ footer a {
   }
   .service-page h1 {
     font-size: 1.6rem;
+  }
+  .service-page .price-card {
+    grid-template-columns: 1fr;
+  }
+  .service-page .price-card .btn {
+    justify-self: start;
   }
 }
