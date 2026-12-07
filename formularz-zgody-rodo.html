@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formularz zgody RODO | mgr Monika Bogdziewicz</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+
+      body {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 11pt;
+        line-height: 1.6;
+        color: #1a1a1a;
+        background: #fff;
+        margin: 0;
+        padding: 0;
+      }
+
+      .page {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 40px 48px 48px;
+      }
+
+      .header {
+        border-bottom: 2px solid #2d5a3d;
+        padding-bottom: 14px;
+        margin-bottom: 24px;
+      }
+
+      .header h1 {
+        font-size: 15pt;
+        font-weight: bold;
+        margin: 0 0 4px;
+        color: #2d5a3d;
+        letter-spacing: 0.01em;
+      }
+
+      .header .subtitle {
+        font-size: 10pt;
+        color: #555;
+        margin: 0;
+      }
+
+      .administrator-box {
+        background: #f5f8f5;
+        border-left: 4px solid #2d5a3d;
+        padding: 10px 14px;
+        margin-bottom: 22px;
+        font-size: 10pt;
+      }
+
+      .administrator-box strong {
+        display: block;
+        margin-bottom: 2px;
+        color: #2d5a3d;
+      }
+
+      h2 {
+        font-size: 11.5pt;
+        font-weight: bold;
+        color: #2d5a3d;
+        margin: 22px 0 8px;
+        border-bottom: 1px solid #d0ddd0;
+        padding-bottom: 4px;
+      }
+
+      p { margin: 0 0 8px; }
+
+      ul {
+        margin: 4px 0 10px 18px;
+        padding: 0;
+      }
+
+      ul li { margin-bottom: 4px; }
+
+      /* ---- Pole wyboru wariantu ---- */
+      .variant-selector {
+        display: flex;
+        gap: 16px;
+        margin: 10px 0 18px;
+        flex-wrap: wrap;
+      }
+
+      .variant-box {
+        flex: 1;
+        min-width: 220px;
+        border: 1.5px solid #2d5a3d;
+        border-radius: 6px;
+        padding: 12px 14px;
+      }
+
+      .variant-box .checkbox-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        font-weight: bold;
+        font-size: 10.5pt;
+      }
+
+      .variant-box .checkbox-row input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+        margin-top: 2px;
+        flex-shrink: 0;
+      }
+
+      .variant-box p {
+        font-size: 9.5pt;
+        color: #555;
+        margin: 6px 0 0 22px;
+      }
+
+      /* ---- Treść zgody ---- */
+      .consent-text {
+        background: #fafafa;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 14px 16px;
+        margin: 10px 0 16px;
+        font-size: 10.5pt;
+      }
+
+      /* ---- Pola formularza ---- */
+      .field-group {
+        margin-bottom: 14px;
+      }
+
+      .field-group label {
+        display: block;
+        font-size: 9.5pt;
+        color: #444;
+        margin-bottom: 3px;
+        font-weight: bold;
+      }
+
+      .field-line {
+        display: block;
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #555;
+        padding: 4px 2px;
+        font-size: 11pt;
+        font-family: inherit;
+        background: transparent;
+        outline: none;
+      }
+
+      .field-row {
+        display: flex;
+        gap: 24px;
+      }
+
+      .field-row .field-group {
+        flex: 1;
+      }
+
+      /* ---- Podpis ---- */
+      .signature-section {
+        display: flex;
+        gap: 32px;
+        margin-top: 28px;
+        align-items: flex-end;
+        flex-wrap: wrap;
+      }
+
+      .signature-box {
+        flex: 1;
+        min-width: 180px;
+      }
+
+      .signature-box label {
+        display: block;
+        font-size: 9pt;
+        color: #555;
+        margin-bottom: 40px;
+      }
+
+      .signature-line {
+        border-top: 1px solid #333;
+        padding-top: 4px;
+        font-size: 9pt;
+        color: #555;
+        text-align: center;
+      }
+
+      /* ---- Informacja o wycofaniu ---- */
+      .info-box {
+        margin-top: 24px;
+        border: 1px dashed #aaa;
+        border-radius: 4px;
+        padding: 10px 14px;
+        font-size: 9.5pt;
+        color: #444;
+      }
+
+      .info-box strong { color: #2d5a3d; }
+
+      /* ---- Stopka ---- */
+      .footer-note {
+        margin-top: 32px;
+        padding-top: 12px;
+        border-top: 1px solid #ddd;
+        font-size: 8.5pt;
+        color: #888;
+        text-align: center;
+      }
+
+      /* ---- Druk ---- */
+      @media print {
+        body { font-size: 10.5pt; }
+        .page { padding: 20px 28px 32px; max-width: 100%; }
+        .variant-box input[type="checkbox"] { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        .no-print { display: none; }
+        @page { margin: 15mm 18mm; }
+      }
+
+      /* ---- Przycisk druku (ekran) ---- */
+      .print-btn {
+        display: inline-block;
+        margin: 0 0 24px;
+        padding: 8px 20px;
+        background: #2d5a3d;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        font-size: 10pt;
+        cursor: pointer;
+        font-family: inherit;
+      }
+
+      .print-btn:hover { background: #1f3f2b; }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+
+      <div class="no-print" style="text-align:right;">
+        <button class="print-btn" onclick="window.print()">🖨 Drukuj / Zapisz PDF</button>
+      </div>
+
+      <div class="header">
+        <h1>Zgoda na przetwarzanie danych szczególnych kategorii</h1>
+        <p class="subtitle">Formularz zgodny z art. 9 ust. 2 lit. a Rozporządzenia (UE) 2016/679 (RODO)</p>
+      </div>
+
+      <div class="administrator-box">
+        <strong>Administrator danych osobowych:</strong>
+        Monika Bogdziewicz, Gabinet Neurologopedyczny, ul. Skorupki 16a, 05-820 Piastów<br />
+        e-mail: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1c7279696e7370737b736c79787d327e737b786675796b757f665c7b717d7570327f7371">[email&#160;protected]</a> &nbsp;|&nbsp; tel. +48 509 275 248
+      </div>
+
+      <!-- WARIANT -->
+      <h2>Wypełnia:</h2>
+      <div class="variant-selector">
+        <div class="variant-box">
+          <div class="checkbox-row">
+            <input type="checkbox" id="var-adult" />
+            <label for="var-adult">Osoba dorosła (zgoda własna)</label>
+          </div>
+          <p>Wyrażam zgodę we własnym imieniu jako pełnoletni/a uczestnik/czka terapii.</p>
+        </div>
+        <div class="variant-box">
+          <div class="checkbox-row">
+            <input type="checkbox" id="var-parent" />
+            <label for="var-parent">Rodzic / opiekun prawny</label>
+          </div>
+          <p>Wyrażam zgodę w imieniu małoletniego dziecka lub osoby pozostającej pod moją opieką prawną.</p>
+        </div>
+      </div>
+
+      <!-- DANE OSOBY UDZIELAJĄCEJ ZGODY -->
+      <h2>Dane osoby udzielającej zgody</h2>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label>Imię i nazwisko</label>
+          <input class="field-line" type="text" />
+        </div>
+        <div class="field-group">
+          <label>Numer telefonu / e-mail</label>
+          <input class="field-line" type="text" />
+        </div>
+      </div>
+
+      <!-- DANE DZIECKA (jeśli dotyczy) -->
+      <h2>Dane dziecka / osoby pod opieką <span style="font-weight:normal;font-size:9.5pt;color:#777;">(wypełnić tylko w przypadku wariantu „Rodzic / opiekun prawny")</span></h2>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label>Imię i nazwisko dziecka / podopiecznego</label>
+          <input class="field-line" type="text" />
+        </div>
+        <div class="field-group">
+          <label>Data urodzenia dziecka / podopiecznego</label>
+          <input class="field-line" type="text" placeholder="dd.mm.rrrr" />
+        </div>
+      </div>
+
+      <!-- TREŚĆ ZGODY -->
+      <h2>Treść zgody</h2>
+
+      <div class="consent-text">
+        <p>
+          Niniejszym wyrażam <strong>wyraźną i dobrowolną zgodę</strong> na przetwarzanie przez administratora
+          danych osobowych szczególnych kategorii (w rozumieniu art. 9 RODO), w szczególności danych dotyczących
+          zdrowia, funkcjonowania, historii terapeutycznej i rozwoju, podanych przeze mnie dobrowolnie
+          w związku ze świadczeniem usług terapii neurologopedycznej.
+        </p>
+        <p><strong>Zakres danych objętych zgodą:</strong></p>
+        <ul>
+          <li>informacje o zgłaszanym problemie, trudnościach i objawach,</li>
+          <li>historia wcześniejszej terapii lub diagnozy,</li>
+          <li>inne informacje o stanie zdrowia lub rozwoju, podane dobrowolnie przez osobę składającą formularz.</li>
+        </ul>
+        <p><strong>Cel przetwarzania:</strong> świadczenie usług terapii neurologopedycznej, planowanie i dokumentowanie przebiegu terapii.</p>
+        <p><strong>Okres przechowywania:</strong> do wycofania zgody lub do upływu 3 lat od daty ostatniej wizyty, w zależności co nastąpi wcześniej.</p>
+      </div>
+
+      <!-- INFORMACJA O PRAWIE DO WYCOFANIA -->
+      <div class="info-box">
+        <strong>Prawo do wycofania zgody:</strong> Zgoda może być wycofana w dowolnym momencie bez podania przyczyny,
+        poprzez kontakt z administratorem danych (pisemnie, mailowo lub telefonicznie). Wycofanie zgody nie wpływa
+        na zgodność z prawem przetwarzania, które miało miejsce przed jej wycofaniem. Po wycofaniu zgody dane
+        szczególnych kategorii zostaną usunięte lub zanonimizowane, chyba że ich dalsze przechowywanie wynika
+        z innych obowiązków prawnych (np. przepisów podatkowych).
+      </div>
+
+      <!-- OŚWIADCZENIE -->
+      <h2>Oświadczenie</h2>
+      <p>
+        Oświadczam, że zapoznałam/em się z <strong>Polityką prywatności</strong> administratora (dostępną
+        na stronie internetowej: <em>neurologopedabogdziewicz.pl/polityka-prywatnosci.html</em>) oraz że
+        podanie powyższych danych jest dobrowolne, a zgoda zostaje udzielona świadomie.
+      </p>
+
+      <!-- PODPIS -->
+      <div class="signature-section">
+        <div class="signature-box">
+          <label>Miejscowość i data</label>
+          <div class="signature-line">miejscowość, data</div>
+        </div>
+        <div class="signature-box" style="flex: 2;">
+          <label>Podpis osoby składającej zgodę</label>
+          <div class="signature-line">czytelny podpis</div>
+        </div>
+      </div>
+
+      <!-- WYPEŁNIA ADMINISTRATOR -->
+      <h2 style="margin-top:32px;">Wypełnia administrator <span style="font-weight:normal;font-size:9.5pt;color:#777;">(do użytku wewnętrznego)</span></h2>
+      <div class="field-row">
+        <div class="field-group">
+          <label>Data przyjęcia zgody</label>
+          <input class="field-line" type="text" placeholder="dd.mm.rrrr" />
+        </div>
+        <div class="field-group">
+          <label>Numer wizyty / identyfikator</label>
+          <input class="field-line" type="text" />
+        </div>
+      </div>
+
+      <div class="footer-note">
+        Formularz opracowany na podstawie art. 9 ust. 2 lit. a RODO. Administratorem danych jest Monika Bogdziewicz, Gabinet Neurologopedyczny, ul. Skorupki 16a, 05-820 Piastów.
+        Pełna polityka prywatności: neurologopedabogdziewicz.pl/polityka-prywatnosci.html
+      </div>
+
+    </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+      // Wyłącz oba checkboxy jednocześnie (wzajemnie się wykluczają)
+      document.getElementById('var-adult').addEventListener('change', function() {
+        if (this.checked) document.getElementById('var-parent').checked = false;
+      });
+      document.getElementById('var-parent').addEventListener('change', function() {
+        if (this.checked) document.getElementById('var-adult').checked = false;
+      });
+    </script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f0f03d0605bf45f1a3b17cf7d5e6861f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
