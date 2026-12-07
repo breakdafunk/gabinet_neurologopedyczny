@@ -47,84 +47,181 @@
     <link rel="mask-icon" href="/safari-pinned-tab.svg?v=3" color="#c9a0a0" />
     <link rel="stylesheet" href="styles.css" />
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": ["LocalBusiness", "MedicalBusiness"],
-        "name": "Gabinet Neurologopedyczny mgr Monika Bogdziewicz",
-        "url": "https://neurologopedabogdziewicz.pl/",
-        "image": "https://neurologopedabogdziewicz.pl/img/logo.png",
-        "telephone": "+48509275248",
-        "email": "neurologopeda.bogdziewicz@gmail.com",
-        "priceRange": "170-500 PLN",
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 52.1866676,
-          "longitude": 20.834543
-        },
-        "hasMap": "https://www.google.com/maps/place/Gabinet+Neurologopedyczny+mgr+Monika+Bogdziewicz/@52.1866676,20.834543,17z",
-        "openingHoursSpecification": {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "08:00",
-          "closes": "18:00"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Piastów" },
-          { "@type": "City", "name": "Pruszków" },
-          { "@type": "City", "name": "Ożarów Mazowiecki" }
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ul. Skorupki 16a",
-          "addressLocality": "Piastów",
-          "postalCode": "05-820",
-          "addressCountry": "PL"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Cennik usług",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": { "@type": "Service", "name": "Konsultacja neurologopedyczna" },
-              "price": "250",
-              "priceCurrency": "PLN"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": { "@type": "Service", "name": "Terapia indywidualna" },
-              "price": "170",
-              "priceCurrency": "PLN"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": { "@type": "Service", "name": "Terapia miofunkcjonalna" },
-              "price": "170",
-              "priceCurrency": "PLN"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": { "@type": "Service", "name": "Terapia miofunkcjonalna z Elektrostymulacją 45 minut" },
-              "price": "190",
-              "priceCurrency": "PLN"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": { "@type": "Service", "name": "Terapia miofunkcjonalna z Elektrostymulacją 30 minut" },
-              "price": "130",
-              "priceCurrency": "PLN"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": { "@type": "Service", "name": "Elektrostymulacja - pakiet 10 zabiegów" },
-              "price": "500",
-              "priceCurrency": "PLN"
-            }
-          ]
+      /* KONTAKT */
+      #kontakt {
+        background: var(--lavender);
+      }
+      .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1rem;
+      }
+      .contact-card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 1.8rem;
+        text-align: center;
+        border: 1px solid rgba(201, 160, 160, 0.3);
+      }
+      .contact-card .icon {
+        font-size: 2rem;
+        margin-bottom: 0.8rem;
+      }
+      .contact-card h3 {
+        font-family: "Lora", serif;
+        margin-bottom: 0.4rem;
+        font-size: 1rem;
+      }
+      .contact-card p,
+      .contact-card a {
+        font-size: 0.9rem;
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .contact-card a:hover {
+        color: var(--accent);
+      }
+
+      .contact-card-link {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        transition:
+          background-color 0.2s ease,
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+      .contact-card-link:hover,
+      .contact-card-link:focus-visible {
+        background: var(--rose);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+      }
+      .contact-card-link:hover h3,
+      .contact-card-link:focus-visible h3 {
+        color: var(--accent-text);
+      }
+      .contact-card-link:focus-visible {
+        outline: 3px solid var(--accent-text);
+        outline-offset: 3px;
+      }
+
+      /* FOOTER */
+      footer {
+        background: var(--rose);
+        text-align: center;
+        padding: 1.5rem;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 640px) {
+        .hero h1 {
+          font-size: 1.9rem;
+        }
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+        .nav-links {
+          gap: 1rem;
+        }
+        .nav-links a {
+          font-size: 0.95rem;
+        }
+        nav {
+          padding: 0.5rem 1.2rem;
+        }
+        .nav-logo img {
+          width: 135px;
+          height: 135px;
+        }
+        .about-photo {
+          width: 280px;
+          height: 371px;
+        }
+        .hero-avatar {
+          width: 375px;
+          height: 375px;
+        }
+        .services-grid {
+          grid-template-columns: 1fr;
         }
       }
-    </script>
+    </style>
+	 <script type="application/ld+json">
+	 {
+	   "@context": "https://schema.org",
+	   "@type": "LocalBusiness",
+	   "name": "Gabinet Neurologopedyczny mgr Monika Bogdziewicz",
+	   "url": "https://neurologopedabogdziewicz.pl/",
+	   "telephone": "+48509275248",
+	   "image": "https://neurologopedabogdziewicz.pl/logo.webp",
+	   "priceRange": "170-500 PLN",
+	   "openingHours": "Fr 09:00-16:00",
+
+	   "address": {
+	 	 "@type": "PostalAddress",
+	 	 "streetAddress": "ul. Skorupki 16a",
+	 	 "addressLocality": "Piastów",
+	 	 "postalCode": "05-820",
+	 	 "addressCountry": "PL"
+	   },
+
+	   "hasOfferCatalog": {
+	 	 "@type": "OfferCatalog",
+	 	 "name": "Cennik usług",
+	 	 "itemListElement": [
+	 		{
+	 		  "@type": "Offer",
+	 		  "itemOffered": {
+	 			 "@type": "Service",
+	 			 "name": "Konsultacja neurologopedyczna"
+	 		  },
+	 		  "price": "250",
+	 		  "priceCurrency": "PLN"
+	 		},
+	 		{
+	 		  "@type": "Offer",
+	 		  "itemOffered": {
+	 			 "@type": "Service",
+	 			 "name": "Terapia indywidualna"
+	 		  },
+	 		  "price": "170",
+	 		  "priceCurrency": "PLN"
+	 		},
+	 		{
+	 		  "@type": "Offer",
+	 		  "itemOffered": {
+	 			 "@type": "Service",
+	 			 "name": "Terapia miofunkcjonalna"
+	 		  },
+	 		  "price": "170",
+	 		  "priceCurrency": "PLN"
+	 		},
+	 		{
+	 		  "@type": "Offer",
+	 		  "itemOffered": {
+	 			 "@type": "Service",
+	 			 "name": "Terapia miofunkcjonalna z elektrostymulacją"
+	 		  },
+	 		  "price": "190",
+	 		  "priceCurrency": "PLN"
+	 		},
+	 		{
+	 		  "@type": "Offer",
+	 		  "itemOffered": {
+	 			 "@type": "Service",
+	 			 "name": "Elektrostymulacja – pakiet 10 zabiegów"
+	 		  },
+	 		  "price": "500",
+	 		  "priceCurrency": "PLN"
+	 		}
+	 	 ]
+	   }
+	 }
+	 </script>
   </head>
   <body>
     <nav>
@@ -167,18 +264,21 @@
             loading="eager"
             decoding="async"
           />
-        </picture>
-          <h1>mgr Monika Bogdziewicz</h1>
-          <p class="subtitle">
-            Neurologopeda · Terapeuta Integracji Sensorycznej · Trener TUS
-          </p>
-          <p class="hero-quote">
-            <strong
-              >„Wszyscy dorośli kiedyś byli dziećmi, ale niewielu z nich pamięta
-              o tym”</strong
-            >
-            — „Mały Książę”, Antoine de Saint-Exupéry
-          </p>
+		  </picture>
+        <h1>Neurologopeda Piastów – mgr Monika Bogdziewicz</h1>
+        <p class="subtitle">
+          Neurologopeda · Terapeuta Integracji Sensorycznej · Trener TUS
+        </p>
+        <p class="hero-quote">
+          <strong
+            >„Wszyscy dorośli kiedyś byli dziećmi, ale niewielu z nich pamięta
+            o tym”</strong
+          >
+          — „Mały Książę”, Antoine de Saint-Exupéry
+        </p>
+		  <p class="hero-description">
+		    W moim gabinecie neurologopedycznym w Piastowie prowadzę konsultacje oraz terapię neurologopedyczną dla niemowląt, dzieci i ich rodziców. Gabinet znajduje się przy ul. Skorupki 16a w Piastowie. Zapraszam do kontaktu telefonicznego lub rezerwacji wizyty online.
+		  </p>
         </div>
       </section>
 
