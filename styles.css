@@ -199,9 +199,8 @@ nav {
   font-family: var(--serif);
   font-weight: 600;
   font-size: clamp(1.6rem, 2.8vw, 2.25rem);
-  line-height: 1.15;
+  line-height: 1.2;
   color: var(--ink);
-  white-space: nowrap;
 }
 .hero .subtitle {
   grid-area: sub;
@@ -605,22 +604,27 @@ footer a {
   white-space: nowrap;
   padding: 0.65rem 1.25rem;
 }
-.service-page .faq-item {
+.service-page .faq-item,
+.home-faq .faq-item {
   border-bottom: 1px solid var(--line);
 }
-.service-page .faq-item:first-of-type {
+.service-page .faq-item:first-of-type,
+.home-faq .faq-item:first-of-type {
   border-top: 1px solid var(--line);
 }
-.service-page .faq-item summary {
+.service-page .faq-item summary,
+.home-faq .faq-item summary {
   cursor: pointer;
   padding: 1rem 0.2rem;
   font-weight: 700;
   color: var(--ink);
 }
-.service-page .faq-item summary::marker {
+.service-page .faq-item summary::marker,
+.home-faq .faq-item summary::marker {
   color: var(--green);
 }
-.service-page .faq-item p {
+.service-page .faq-item p,
+.home-faq .faq-item p {
   margin: 0;
   padding: 0 0.2rem 1rem 1.15rem;
   color: var(--muted);
@@ -718,4 +722,12 @@ footer a {
     grid-column: 1;
     grid-row: auto;
   }
+}
+
+.hero .h1-secondary {
+  font-size: 0.7em;
+  font-weight: 400;
+}
+.home-faq .faq-item {
+  text-align: left;
 }
